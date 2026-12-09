@@ -1,0 +1,17 @@
+system,dataset,aqe,query,median_ms,runs_ms
+spark_delta,balanced,off,Q1,147.2318,160.5573;134.7056;147.2318
+spark_delta,balanced,off,Q2,484.9724,498.4087;484.9724;418.9803
+spark_delta,balanced,off,Q3,372.1228,435.3345;359.3422;372.1228
+spark_delta,balanced,off,Q4,208.3991,217.6155;208.3991;204.5991
+spark_delta,balanced,on,Q1,124.5293,139.9770;123.8880;124.5293
+spark_delta,balanced,on,Q2,461.6125,564.2497;461.6125;371.0400
+spark_delta,balanced,on,Q3,297.1683,297.1683;267.9495;390.3722
+spark_delta,balanced,on,Q4,185.7933,185.7933;187.1006;170.4624
+spark_delta,skewed,on,Q1,109.2816,109.2816;108.7812;110.3530
+spark_delta,skewed,on,Q2,328.5836,328.5836;295.5067;405.6466
+spark_delta,skewed,on,Q3,279.8949,234.3202;343.9044;279.8949
+spark_delta,skewed,on,Q4,189.1115,187.1403;189.1115;190.4084
+spark_delta,skewed,off,Q1,110.2042,110.5685;110.2042;109.0651
+spark_delta,skewed,off,Q2,467.9518,375.9795;467.9518;639.4343
+spark_delta,skewed,off,Q3,498.1015,375.3556;544.8759;498.1015
+spark_delta,skewed,off,Q4,171.8403,655.2429;154.8903;171.8403

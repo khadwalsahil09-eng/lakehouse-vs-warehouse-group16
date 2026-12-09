@@ -1,0 +1,57 @@
+system,dataset,aqe,query,median_ms
+PostgreSQL,balanced,N/A,Q1,5.2031
+PostgreSQL,balanced,N/A,Q2,22.677
+PostgreSQL,balanced,N/A,Q3,18.6646
+PostgreSQL,balanced,N/A,Q4,7.8335
+PostgreSQL,skewed,N/A,Q1,5.1417
+PostgreSQL,skewed,N/A,Q2,23.5904
+PostgreSQL,skewed,N/A,Q3,17.2104
+PostgreSQL,skewed,N/A,Q4,9.3959
+DuckDB CSV,balanced,N/A,Q1,0.2678
+DuckDB CSV,balanced,N/A,Q2,4.5684
+DuckDB CSV,balanced,N/A,Q3,3.5928
+DuckDB CSV,balanced,N/A,Q4,1.622
+DuckDB CSV,skewed,N/A,Q1,0.249
+DuckDB CSV,skewed,N/A,Q2,4.684
+DuckDB CSV,skewed,N/A,Q3,4.6834
+DuckDB CSV,skewed,N/A,Q4,1.6751
+DuckDB Parquet,balanced,N/A,Q1,0.3049
+DuckDB Parquet,balanced,N/A,Q2,4.8544
+DuckDB Parquet,balanced,N/A,Q3,4.0561
+DuckDB Parquet,balanced,N/A,Q4,1.4569
+DuckDB Parquet,skewed,N/A,Q1,0.3574
+DuckDB Parquet,skewed,N/A,Q2,4.8322
+DuckDB Parquet,skewed,N/A,Q3,4.873
+DuckDB Parquet,skewed,N/A,Q4,1.6582
+Spark CSV,balanced,off,Q1,161.8077
+Spark CSV,balanced,off,Q2,631.6021
+Spark CSV,balanced,off,Q3,552.9628
+Spark CSV,balanced,off,Q4,298.6295
+Spark CSV,balanced,on,Q1,171.4531
+Spark CSV,balanced,on,Q2,496.3731
+Spark CSV,balanced,on,Q3,466.7852
+Spark CSV,balanced,on,Q4,202.7063
+Spark CSV,skewed,on,Q1,111.9769
+Spark CSV,skewed,on,Q2,516.7739
+Spark CSV,skewed,on,Q3,362.8264
+Spark CSV,skewed,on,Q4,172.4841
+Spark CSV,skewed,off,Q1,111.3343
+Spark CSV,skewed,off,Q2,670.8672
+Spark CSV,skewed,off,Q3,488.2837
+Spark CSV,skewed,off,Q4,155.9316
+Spark Delta Lake,balanced,off,Q1,147.2318
+Spark Delta Lake,balanced,off,Q2,484.9724
+Spark Delta Lake,balanced,off,Q3,372.1228
+Spark Delta Lake,balanced,off,Q4,208.3991
+Spark Delta Lake,balanced,on,Q1,124.5293
+Spark Delta Lake,balanced,on,Q2,461.6125
+Spark Delta Lake,balanced,on,Q3,297.1683
+Spark Delta Lake,balanced,on,Q4,185.7933
+Spark Delta Lake,skewed,on,Q1,109.2816
+Spark Delta Lake,skewed,on,Q2,328.5836
+Spark Delta Lake,skewed,on,Q3,279.8949
+Spark Delta Lake,skewed,on,Q4,189.1115
+Spark Delta Lake,skewed,off,Q1,110.2042
+Spark Delta Lake,skewed,off,Q2,467.9518
+Spark Delta Lake,skewed,off,Q3,498.1015
+Spark Delta Lake,skewed,off,Q4,171.8403

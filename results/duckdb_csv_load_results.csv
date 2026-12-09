@@ -1,0 +1,3 @@
+system,dataset,load_ms,orders_count,lineitem_count
+duckdb,balanced,345.0788,20000,100000
+duckdb,skewed,57.8117,20000,100000

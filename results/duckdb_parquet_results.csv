@@ -1,0 +1,9 @@
+dataset,query,median_ms
+balanced,Q1,0.3049
+balanced,Q2,4.8544
+balanced,Q3,4.0561
+balanced,Q4,1.4569
+skewed,Q1,0.3574
+skewed,Q2,4.8322
+skewed,Q3,4.873
+skewed,Q4,1.6582

@@ -1,0 +1,9 @@
+system,dataset,query,median_ms,runs_ms
+postgres,balanced,Q1,5.2031,5.2499;5.2031;5.1146
+postgres,balanced,Q2,22.677,22.6165;22.6770;23.4420
+postgres,balanced,Q3,18.6646,18.6646;16.2667;18.6838
+postgres,balanced,Q4,7.8335,7.5054;7.8335;8.3012
+postgres,skewed,Q1,5.1417,5.1417;5.0662;5.4158
+postgres,skewed,Q2,23.5904,27.0768;23.5904;22.5925
+postgres,skewed,Q3,17.2104,17.2104;17.2001;17.2500
+postgres,skewed,Q4,9.3959,9.3959;9.4151;9.0162
